@@ -1,0 +1,43 @@
+
+
+* body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #72889b;
+} 
+
+p {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    color: #282c2f; 
+}
+
+button {
+    background-color: #ffa07a;
+    color: rgb(170, 72, 72);
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1em;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 30px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    background-color: #ff7f50;
+}
+
+#dogImage {
+    max-width: 80%;
+    max-height: 500px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    border: 5px solid #add8e6;
+}
